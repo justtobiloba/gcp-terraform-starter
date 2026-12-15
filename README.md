@@ -1,10 +1,10 @@
 # GCP Terraform Starter
 
-Provisions a secure Google coud environment with terraform.
+Provisions a secure Google cloud environment with terraform.
 
 ## What it builds
 - Custom VPC  and subnet (europe-west2)
-- Firewall rule allowing SSH only from Google's IAP rangr
+- Firewall rule allowing SSH only from Google's IAP range
 - Compute Engine VM (e2-micro, Debian 12) with no public IP
 - Cloud storage bucket with uniform bucket-level access
 - Service account for the VM with read-only access to the bucket
